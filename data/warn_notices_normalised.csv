@@ -1,0 +1,347 @@
+sheet_year,company,is_update,warn_date_raw,warn_date,begin_date_raw,begin_date,total_notified,co_workers,perm,temp,furlough,naics_raw
+2021,SSDI,1,4/21/2019,2019-04-21,4/21/2019,2019-04-21,,9,3,2,4,Sector 81: Other services (except public administration)
+2021,Monkey's Avatar,1,9/1/2020,2020-09-01,9/15/2020,2020-09-15,,2,0,2,0,Sector 56: Administrative and support and waste management and remediation services
+2021,Haley A Jackson,0,10/1/2020,2020-10-01,10/1/2020,2020-10-01,,1,1,0,0,"Sector 54: Professional, scientific and technical services"
+2021,Southwest Airlines - Update,1,1/8/2021,2021-01-08,,,,0,0,0,0,Sector 48: Transportation & Warehousing
+2021,Strive Communities Management,0,1/14/21,2021-01-14,3/15/21,2021-03-15,,76,76,0,0,Sector:53: Real Estate Rental & Leasing/531190
+2021,Concentrix,0,1/25/21,2021-01-25,3/31/21,2021-03-31,,107,107,0,0,Sector 51: Information
+2021,United Airlines,0,1/29/21,2021-01-29,3/31/21,2021-03-31,,993,10,0,983,Sector 48: Transportation & Warehousing
+2021,Vestas Blades America Inc.,0,2/17/21,2021-02-17,4/17/21,2021-04-17,,280,280,0,0,Sector 22: Utilities/Wind Electric Power Generation
+2021,Crestview Management LLC/Columbia Sussex Management,0,2/18/21,2021-02-18,4/1/21,2021-04-01,,93,93,0,0,Sector 53: Real Estate Rental & Leasing / 531311- Residential Property Managers
+2021,Johnson & Wales University,0,2/18/21,2021-02-18,5/4/21,2021-05-04,,107,107,0,0,Sector: 61 Educational Services
+2021,Orion Logistics LLC - Amazon Delivery Service Partner,0,2/22/2021,2021-02-22,12/27/2020,2020-12-27,,89,87,2,0,Sector 48-49: Transportation and warehousing
+2021,PomeroyTechnologies,0,2/26/21,2021-02-26,4/30/21,2021-04-30,,44,44,0,0,Sector 42: Consumer Electronics & Computers Retail
+2021,Hill,0,3/11/2021,2021-03-11,1/17/2019,2019-01-17,,9,3,3,3,Sector 72: Accommodation and food services
+2021,Santander Consumer USA,0,3/23/21,2021-03-23,12/31/21,2021-12-31,,417,417,0,0,Sector 55:  Management of companies & enterprises
+2021,"Novartis Gene Therapies, Inc.",0,3/24/21,2021-03-24,7/9/21,2021-07-09,,400,400,0,0,Sector 32: Manufacturing/pharmaceutical preparation manufacturing
+2021,TTECH Services Corporation,0,4/13/21,2021-04-13,6/26/21,2021-06-26,,252,252,0,0,Sector 51: Information
+2021,ART Asset Adjusters,0,4/23/21,2021-04-23,4/23/21,2021-04-23,,5,5,0,0,Sector 56: Asset Adjusters
+2021,ABM,0,5/6/21,2021-05-06,5/31/21,2021-05-31,,233,233,0,0,Sector 56: Facilities Support Services
+2021,T. Rowe Price,0,5/19/21,2021-05-19,8/1/21,2021-08-01,,287,287,0,0,Sector 52: Investment Banking and Securities Dealing
+2021,Katerra Inc.,0,6/1/21,2021-06-01,6/4/21,2021-06-04,,102,102,0,0,Sector 23: Construction
+2021,Katerra Inc. Update Supplemental,1,6/3/21,2021-06-03,6/4/21,2021-06-04,,,,0,0,Sector 23: Construction
+2021,T&H Services LLC,0,6/4/2021,2021-06-04,8/5/2021,2021-08-05,,100,0,50,50,Sector 23: Construction
+2021,"Computer Task Group, Inc",0,6/22/2021,2021-06-22,8/31/2021,2021-08-31,,89,89,0,0,"Sector 54: Professional, scientific and technical services"
+2021,Katerra Inc. Update Supplemental2,1,7/2/21,2021-07-02,6/4/21,2021-06-04,,,,0,0,Sector 23: Construction
+2021,Walmart Store #6177,0,7/6/21,2021-07-06,7/23/21,2021-07-23,,85,85,0,0,Sector 45: Retail Trade
+2021,"Process Solutions of Durango, Inc.",0,7/15/2021,2021-07-15,7/15/2021,2021-07-15,,2,0,0,2,Sector 31-33: Manufacturing
+2021,United Airlines Update,1,7/30/21,2021-07-30,10/19/21,2021-10-19,,434,434,0,0,Sector 48: Transportation & Warehousing
+2021,Continuum of Colorado,0,8/2/2021,2021-08-02,10/2/2021,2021-10-02,,8,8,0,0,Sector 81: Other services (except public administration)
+2021,The beez kneez organic gardens,0,8/15/2021,2021-08-15,7/20/2020,2020-07-20,,6,4,2,0,Sector 81: Other services (except public administration)
+2021,Continuum of Colorado,0,9/7/2021,2021-09-07,11/8/2021,2021-11-08,,5,5,0,0,Sector 81: Other services (except public administration)
+2021,Continuum of Colorado,0,9/7/2021,2021-09-07,11/8/2021,2021-11-08,,9,9,0,0,Sector 81: Other services (except public administration)
+2021,Crestone Peak Resources LLC,0,9/9/2021,2021-09-09,10/15/2021,2021-10-15,,56,56,0,0,"Sector 21: Mining, quarrying and oil and gas extraction"
+2021,Crestone Peak Resources LLC,0,9/9/2021,2021-09-09,10/15/2021,2021-10-15,,90,90,0,0,"Sector 21: Mining, quarrying and oil and gas extraction"
+2021,Crestone Peak Resources LLC,0,9/9/2021,2021-09-09,10/15/2021,2021-10-15,,13,13,0,0,"Sector 21: Mining, quarrying and oil and gas extraction"
+2021,Moore Bros,0,9/13/2021,2021-09-13,9/13/2021,2021-09-13,,6,3,0,3,Sector 23: Construction
+2021,First Nation Group,0,10/7/2021,2021-10-07,10/7/21,2021-10-07,,12,12,0,0,Sector 42: Wholesale Trade Durable Goods
+2021,Zillow Group,0,11/4/21,2021-11-04,1/3/22,2022-01-03,,20,20,0,0,Sector 53: Real Estate Rental & Leasing
+2021,Zillow Group Update 11-18-21,1,11/18/21,2021-11-18,1/17/22,2022-01-17,,1,1,0,0,Sector 53: Real Estate Rental & Leasing
+2021,Ouray Silver Mines,0,11/22/21,2021-11-22,12/22/21,2021-12-22,,83,83,0,0,"Sector 21: Mining, Quarrying, and Oil & Gas Extraction"
+2021,HSS Inc.,0,11/29/21,2021-11-29,12/31/21,2021-12-31,,94,94,0,0,Sector 62: Healthcare and Social Assistance
+2021,Monitronics International- Brinks Home,0,12/20/21,2021-12-20,10/10/21,2021-10-10,,,,0,0,Sector 561621: Security Systems Services
+2021,513 Hotel Operating LLC,0,12/30/21,2021-12-30,12/31/21,2021-12-31,,160,160,0,0,Sector 72: Accomodation and food services
+2022,DPI Specialty Foods,0,3/11/21,2021-03-11,5/10/22,2022-05-10,122,122,122,0,0,Sector 42: Wholesale Trade
+2022,513 Hotel Operating,0,12/30/21,2021-12-30,12/31/21,2021-12-31,160,160,160,0,0,Sector 72: Accomodation & Food Services
+2022,Good Samaritan - Bonell Community,0,1/3/22,2022-01-03,3/5/22,2022-03-05,143,143,143,0,0,Sector 62: Healthcare & Social Assistance
+2022,Twitter (Boulder),0,1-4-22,2022-01-04,1/4/2023,2023-01-04,,87,87,0,0,Sector 51: Information 519290 Web Search Portals & Other Info Services
+2022,American Financing Company,0,1-16-22,2022-01-16,11/18/2022,2022-11-18,,194,194,0,0,Sector 522310 : Mortgage and Nonmortgage Loan Brokers
+2022,Zillow Group - Supplemental,1,1/20/22,2022-01-20,1/3/22,2022-01-03,36,36,36,0,0,Sector 53: Real Estate Rental & Leasing
+2022,Zillow Group - Supplemental,1,2/17/22,2022-02-17,3/21/22,2022-03-21,39,39,39,0,0,Sector: 53: Real Estate Rental & Leasing
+2022,Ready Responders Inc.,0,2/18/22,2022-02-18,2/1/22,2022-02-01,1,1,1,0,0,Sector 62 Healthcare  & Social Services
+2022,Watsonville Community Hospital,0,3-17-22,2022-03-17,5/16/22,2022-05-16,,,,,,Sector 62: Healthcare & Social Assistance
+2022,Zillow Group - Supplemental,1,3/21/22,2022-03-21,1/2/22,2022-01-02,44,44,44,0,0,Sector 53: Real Estate Rental & Leasing
+2022,Cripple Creek Care Center,0,4/15/2022,2022-04-15,3/3/2022,2022-03-03,9,0,0,0,0,Sector 62: Healthcare & Social Assistance
+2022,Sparboe Farms,0,5/2/22,2022-05-02,05/04/22,2022-05-04,95,95,0,95,0,"Sector: 11: Agriculture, forestry, fishing & hunting"
+2022,Watsonville Community Hospital (Update),1,5/11/22,2022-05-11,7/14/22,2022-07-14,658,658,658,0,0,Sector 62: Healthcare & Social Assistance
+2022,All Money Financial Group,0,6/1/2022,2022-06-01,9/26/2024,2024-09-26,10,10,10,0,0,Sector 52: Finance and Insurance
+2022,Total Energy Solutions,0,6/13/22,2022-06-13,6/13/2022,2022-06-13,6,6,0,6,0,Sector 22: Utilities
+2022,"Integrated Health Services at Colorado Springs, Inc.",1,6/23/2022,2022-06-23,8/22/2022,2022-08-22,144,144,144,0,0,Sector 62: Healthcare & Social Assistance
+2022,Vivage,0,6/23/22,2022-06-23,8/22/2022,2022-08-22,144,144,144,0,0,Sector 62: Healthcare & Social Assistance
+2022,Watsonville Community Hospital (Update),1,7/11/2022,2022-07-11,8/17/2022,2022-08-17,673,673,673,0,0,Sector 62: Healthcare & Social Assistance
+2022,HSS Inc.,0,7/12/22,2022-07-12,9/1/2022,2022-09-01,230,230,230,0,0,Sector 56: Administrative and Support and Waste Management and Remediation Services
+2022,Metco Landscaping (Arvada),0,8/1/22,2022-08-01,7/28/22,2022-07-28,60,60,60,0,0,Sector 561730: Landscaping
+2022,Metco Landscaping (Aurora HQ),0,8/1/22,2022-08-01,7/28/22,2022-07-28,165,165,165,0,0,Sector 561730: Landscaping
+2022,Metco Landscaping (Aurora),0,8/1/22,2022-08-01,7/28/22,2022-07-28,44,44,44,0,0,Sector 561730: Landscaping
+2022,Metco Landscaping (Colo Springs),0,8/1/22,2022-08-01,7/28/22,2022-07-28,36,36,36,0,0,Sector 561730: Landscaping
+2022,Metco Landscaping (Englewood),0,8/1/22,2022-08-01,7/28/22,2022-07-28,38,38,38,0,0,Sector 561730: Landscaping
+2022,Chord Energy,0,9/29/22,2022-09-29,12/1/2022,2022-12-01,,104,104,0,0,Sector: 22 Utilities 118 Other Electrical Power Generators
+2022,Platerra Foods,0,9/29/22,2022-09-29,11/30/2022,2022-11-30,,121,121,0,0,"Sector 31, 311: Food Manufacturing"
+2022,Starry Inc.,0,10/20/22,2022-10-20,10/21/2022,2022-10-21,,41,41,0,0,Sector 51: Information
+2022,Astra Space Inc.,0,11/9/22,2022-11-09,11/9/2022,2022-11-09,,,,0,0,Sector 336414: Guided Missile and Space Vehicle Manufacturing
+2022,Rume Health,0,11/21/22,2022-11-21,1/20/2023,2023-01-20,,1,1,0,0,Sector 62:Healthcare & Social Assistance
+2022,Twitter (Boulder) Supplemental,1,11/25/22,2022-11-25,1/20/2023,2023-01-20,,,,0,0,Sector 51: Information 519290 Web Search Portals & Other Info Services
+2022,Inscripta,0,12/2/22,2022-12-02,,,,43,43,0,0,"Sector 54: Professional, Scientific Services"
+2022,Centura Porter Place,0,12/14/22,2022-12-14,2/17/2023,2023-02-17,,55,55,0,0,Sector 62: Healthcare & Social Assistance
+2022,Wanzek Construction,0,1/3/23,2023-01-03,1/3/2023,2023-01-03,,666,666,0,0,Sector 23: Construction
+2023,Wanzek Construction,0,1/3/23,2023-01-03,1/3/23,2023-01-03,666,666,666,0,0,Sector 23: Construction
+2023,Gymshark,0,1/9/23,2023-01-09,3/10/23,2023-03-10,67,67,67,0,0,Sector 31: Manufacturing
+2023,Specialized Bicycle Components,0,1/11/23,2023-01-11,1/13/23,2023-01-13,15,15,15,0,0,Sector 42: Wholesale Trade
+2023,DCP Midstream,0,1/25/23,2023-01-25,3/31/23,2023-03-31,136,136,136,0,0,Sector 22: Natural Gas Distribution
+2023,Curaleaf,0,1/26/23,2023-01-26,3/26/23,2023-03-26,47,47,47,0,0,Sector 32: Manufacturing
+2023,Pinnacle Architectural Lighting Inc.,0,2/1/23,2023-02-01,6/30/23,2023-06-30,151,151,151,0,0,Sector  541490: Other Specialized Design Services
+2023,Covercraft Industries LLC,0,2/9/23,2023-02-09,4/14/23,2023-04-14,49,49,49,0,0,Sector 1: 314910: Textile Bag and Canvas Mills
+2023,WIX.com,0,2/15/23,2023-02-15,2/15/23,2023-02-15,62,62,62,0,0,"Sector 51,5182: Data Processing Hosting & Related Services"
+2023,Chipper Cash,0,2/16/23,2023-02-16,02/17/23,2023-02-17,49,5,5,0,0,Sector 51: Information
+2023,Aspen Sports Hyatt Retail Store,0,2/27/23,2023-02-27,,,4,4,,,,"Sector:45,451 : Sporting Goods"
+2023,Aspen Sports Snowmass Mall,0,2/27/23,2023-02-27,,,13,13,,,,"Sector:45,451 : Sporting Goods"
+2023,Aspen Sports St. Regis Retail,0,2/27/23,2023-02-27,,,9,9,,,,"Sector:45,451 : Sporting Goods"
+2023,Aspen Sports Viewline Retail,0,2/27/23,2023-02-27,,,4,4,,,,"Sector:45,451 : Sporting Goods"
+2023,Aspen Sports Snowmass Retail Store,0,2/27/23,2023-02-27,,,3,3,,,,"Sector:45,451 : Sporting Goods"
+2023,Aspen Sports Demo,0,2/27/23,2023-02-27,,,5,5,,,,"Sector:45,451 : Sporting Goods"
+2023,Aspen Sports Tune - Snowmass,0,2/27/23,2023-02-27,,,6,6,,,,"Sector:45,451 : Sporting Goods"
+2023,Aspen Sports Valet - Snowmass,0,2/27/23,2023-02-27,,,3,3,,,,"Sector:45,451 : Sporting Goods"
+2023,Burton Telluride Retail,0,2/27/23,2023-02-27,,,5,5,,,,"Sector:45,451 : Sporting Goods"
+2023,Neve Sports - Telluride,0,2/27/23,2023-02-27,,,10,10,,,,"Sector:45,451 : Sporting Goods"
+2023,Patagonia Snowmass,0,2/27/23,2023-02-27,,,7,7,,,,"Sector:45,451 : Sporting Goods"
+2023,Telluride Sports Camel's Garden,0,2/27/23,2023-02-27,,,,,,,,"Sector:45,451 : Sporting Goods"
+2023,Telluride Sports - Cimarron Lodge,0,2/27/23,2023-02-27,,,,,,,,"Sector:45,451 : Sporting Goods"
+2023,Telluride Sports - Franz Klammer,0,2/27/23,2023-02-27,,,,,,,,"Sector:45,451 : Sporting Goods"
+2023,Telluride Sports - Gondola Plaza,0,2/27/23,2023-02-27,,,,,,,,"Sector:45,451 : Sporting Goods"
+2023,Telluride Sports Main Street,0,2/27/23,2023-02-27,,,,,,,,"Sector:45,451 : Sporting Goods"
+2023,Telluride Sports - The Peaks,0,2/27/23,2023-02-27,,,,,,,,"Sector:45,451 : Sporting Goods"
+2023,The North Face - Snowmass,0,2/27/23,2023-02-27,,,,,,,,"Sector:45,451 : Sporting Goods"
+2023,The North Face - Telluride Retail,0,2/27/23,2023-02-27,,,,,,,,"Sector:45,451 : Sporting Goods"
+2023,Friday Health Plans,0,3/1/23,2023-03-01,4/30/23,2023-04-30,98,98,98,0,0,"Sector 52,411: Direct Life, Health & Med Insurance"
+2023,Aspiration Partners Inc.,0,3/24/23,2023-03-24,5/26/2023,2023-05-26,,,,0,0,Sector:55 Management of Companies & Enterprises
+2023,Laramar Group LLC,0,3/30/23,2023-03-30,,,,76,76,0,0,Sector 53: Real Estate and Rental & Leasing
+2023,Prescient LLC,0,3/31/23,2023-03-31,3/31/2023,2023-03-31,,50,50,0,0,Sector 33: Manufacturing
+2023,David's Bridal,0,4/14/23,2023-04-14,,,,138,138,0,0,Sector 44: Retail Trade
+2023,MV Transportation,0,4/27/23,2023-04-27,6/30/23,2023-06-30,,198,198,0,0,Sector 48: Transportation & Warehousing
+2023,Via Mobility Services,0,5/1/23,2023-05-01,7/1/2023,2023-07-01,,120,120,0,0,Sector 48: Transporation and Warehousing
+2023,Davids Bridal (Update),1,5/24/23,2023-05-24,6/23/23,2023-06-23,,138,138,0,0,Sector 44: Retail Trade
+2023,Amentum,0,5/26/23,2023-05-26,7/27/2023,2023-07-27,19,19,19,0,0,"Sector: 56,2910: Remediation Services"
+2023,Hard Rock Cafe International STD,0,5/30/23,2023-05-30,7/29/2023,2023-07-29,54,54,54,0,0,Sector 72: Accommodation & Food Services
+2023,Davids Bridal (Update),1,6/12/23,2023-06-12,8/20/2023,2023-08-20,138,138,138,0,0,Sector 44: Retail Trade
+2023,Gannett (Pueblo Chieftian),0,6/13/23,2023-06-13,8/14/2023,2023-08-14,50,50,50,0,0,Sector 2022: Publishing
+2023,Bitwise Industries,0,6/14/23,2023-06-14,8/14/2023,2023-08-14,13,13,13,0,0,"Sector 54: Professional, Scientific, & Technical Services"
+2023,Friday Health Plans Update (6-19-23),1,6/19/23,2023-06-19,6/23/2023,2023-06-23,323,323,323,0,0,"Sector 52, 411 Direct Life Health & Medical Insurance"
+2023,Autism Home Support Services (Greeley),0,6/20/23,2023-06-20,8/21/2023,2023-08-21,70,70,70,0,0,"Sector 62,1600: Home Healthcare Services"
+2023,Autism Home Support Services (Westminster),0,6/20/23,2023-06-20,8/21/2023,2023-08-21,68,68,68,0,0,"Sector 62,1600: Home Healthcare Services"
+2023,Autism Home Support Services (Centennial),0,6/20/23,2023-06-20,8/21/2023,2023-08-21,101,101,101,0,0,"Sector: 62,1600 Home Healthcare Services"
+2023,Davids Bridal Update 6-29-23,1,6/29/23,2023-06-29,7/17/2023,2023-07-17,0,0,138,0,0,Sector 44: Retail Trade
+2023,CDI HS (Community Development Institute Head Start),0,6/30/23,2023-06-30,8/31/2023,2023-08-31,120,120,120,0,0,Sector 62: Health Care and Social Assistance
+2023,Amentum,0,7/3/23,2023-07-03,8/31/2023,2023-08-31,27,27,27,0,0,"Sector: 56,2910: Remediation Services"
+2023,Bank of the West,0,7/11/23,2023-07-11,9/15/2023,2023-09-15,56,56,56,0,0,"Sector 52,2110: Commercial Banking"
+2023,Namasté Alzheimer Center,0,7/20/23,2023-07-20,10/1/2023,2023-10-01,64,64,64,0,0,Sector: 62: Healthcare and Social Assistance
+2023,DePuy Spine Limited Partnership (Johnson & Johnson),0,7/24/23,2023-07-24,9/22/2023,2023-09-22,15,15,15,0,0,"Sector 42,2450: Medical, Dental, Hospital & Supplies Merchant Wholesaler"
+2023,Novembal,0,7/28/23,2023-07-28,9/30/2023,2023-09-30,,,,0,0,"Sector 32: Manufacturing; 32,6121 Unlaminated Plastics Profile Shape Manufacturing"
+2023,Yellow Corporation & Operating Affiliates,0,7/30/23,2023-07-30,7/30/2023,2023-07-30,331,331,,0,0,"Sector 48,4121: General Freight Trucking Long Distance Truckload"
+2023,YRC Inc dba YRC Freight,0,7/30/23,2023-07-30,7/30/23,2023-07-30,,,,0,0,"Sector 48,4121: General Freight Trucking Long Distance Truckload"
+2023,USF Holland,0,7/30/23,2023-07-30,7/30/23,2023-07-30,,,,0,0,"Sector 48,4121: General Freight Trucking Long Distance Truckload"
+2023,New Penn Motor Express LLC,0,7/30/23,2023-07-30,7/30/23,2023-07-30,,,,0,0,"Sector 48,4121: General Freight Trucking Long Distance Truckload"
+2023,"USF Reddaway, Inc.",0,7/30/23,2023-07-30,7/30/23,2023-07-30,,,,0,0,"Sector 48,4121: General Freight Trucking Long Distance Truckload"
+2023,"KeHe Distributors, Inc.",0,8/2/23,2023-08-02,11/3/2023,2023-11-03,24,24,24,0,0,"Sector 42: Wholesale Trade, 42,4490 Merchant Wholesaler, Non Durable Goods"
+2023,DePuy Spine Limited Partnership (Johnson & Johnson),0,8/7/23,2023-08-07,10/6/2023,2023-10-06,10,10,10,0,0,"Sector 42,2450: Medical, Dental, Hospital & Supplies Merchant Wholesaler"
+2023,Astra Space Operations,0,8/7/23,2023-08-07,8/4/2023,2023-08-04,61,61,61,0,0,Sector 33: Manufacturing
+2023,Federal Express - Colorado Springs,0,8/9/23,2023-08-09,11/3/2023,2023-11-03,94,94,94,0,0,Sector 49: Transportation and Warehousing
+2023,Federal Express  - Pueblo,0,8/10/23,2023-08-10,11/3/2023,2023-11-03,53,53,53,0,0,Sector 49: Transportation and Warehousing
+2023,Amentum,0,8/11/23,2023-08-11,10/12/2023,2023-10-12,14,14,14,0,0,"Sector: 56,2910: Remediation Services"
+2023,Ouray Sportsware - L2 Brands,0,8/18/23,2023-08-18,10/17/2023,2023-10-17,154,154,2,0,0,Sector 45: Retail Trade
+2023,Immunity Bio Inc.,0,8/18/23,2023-08-18,10/17/2023,2023-10-17,59,59,59,0,0,"Sector 54: Professional, Scientific, & Technical Services"
+2023,Chevron USA,0,8/25/23,2023-08-25,10/31/2023,2023-10-31,,,,0,0,"Sector 32,4110: Petroleum Refineries"
+2023,Packers Sanitation Services (PSSI),0,8/29/23,2023-08-29,10/26/2023,2023-10-26,110,110,110,0,0,Sector: 562212 - Solid Waste Landfill
+2023,Aktiv Phama,0,8/29/23,2023-08-29,8/25/23,2023-08-25,70,70,70,0,0,Sector 33: Manufacturing/Pharmaceuticals
+2023,Prescient LLC,0,8/31/23,2023-08-31,8/31/23,2023-08-31,60,60,60,0,0,Sector 33: Manufacturing
+2023,American Nursery Services,0,9/5/23,2023-09-05,12/31/23,2023-12-31,25,25,25,0,0,Sector 44: Retail Trade
+2023,Divvy Homes Inc.,0,9/7/23,2023-09-07,11/7/23,2023-11-07,,10,10,0,0,Sector 52: Finance & Insurance
+2023,Amentum,0,9/15/23,2023-09-15,11/17/23,2023-11-17,21,31,21,0,0,"Sector: 56,2910: Remediation Services"
+2023,First Savings Bank,0,9/29/23,2023-09-29,11/30/23,2023-11-30,135,2,2,0,0,Sector: 52: Finance & Insurance
+2023,Gannett (Pueblo Chieftian) - Update,1,10/2/23,2023-10-02,,,,,,,,Sector 2022: Publishing
+2023,Pfizer,0,10/3/23,2023-10-03,12/4/23,2023-12-04,,,,0,0,Sector 32: Manufacturing
+2023,SMX Cargo LLC,0,10/9/23,2023-10-09,12/17/2023,2023-12-17,84,84,84,0,0,561320/ Temporary Help Services
+2023,Cygnus Home Service dba Yelloh,0,10/25/23,2023-10-25,12/15/23,2023-12-15,51,51,51,0,0,"72,2330: Mobile Food Service"
+2023,Depuy Spine LP (Johnson & Johnson),0,10/30/23,2023-10-30,12/29/23,2023-12-29,67,67,5,0,0,"Sector 42,2450: Medical, Dental, Hospital & Supplies Merchant Wholesaler"
+2023,Dish Network LLC,0,11/8/23,2023-11-08,1/7/24,2024-01-07,466,466,466,0,0,Sector 517111: Wired Telecommunications Carriers
+2023,Dish Network LLC Supplement,1,11/9/23,2023-11-09,1/8/24,2024-01-08,33,33,33,0,0,Sector 517111: Wired Telecommunications Carriers
+2023,Amentum,0,11/21/23,2023-11-21,1/1/24,2024-01-01,54,54,54,0,0,"Sector: 56,2910: Remediation Services"
+2023,Broadcom / VM Ware,0,11/27/23,2023-11-27,1/26/24,2024-01-26,184,184,184,0,0,Sector: 334413 Semi Conductor & Related Device Manufacturing
+2023,Matheson Flight Extenders Inc.,0,12/1/23,2023-12-01,1/31/24,2024-01-31,60,60,60,0,0,Sector 49: Transportation and Warehousing
+2023,FSC Edge,0,12/1/23,2023-12-01,12/1/23,2023-12-01,1,1,1,0,0,Sector  51: Information
+2023,Ascent Classical Academy of Douglas County,0,12/28/23,2023-12-28,12/31/23,2023-12-31,149,149,149,0,0,Sector 61: Educational Services
+2023,Ascent Classical Academy of Northern Colorado,0,12/28/23,2023-12-28,12/31/23,2023-12-31,87,87,87,0,0,Sector 61: Educational Services
+2023,Ascent Classical Academy of Norther Denver,0,12/28/23,2023-12-28,12/31/23,2023-12-31,33,33,33,0,0,Sector 61: Educational Services
+2023,Ascent Classical Academy of Grand Junction,0,12/28/23,2023-12-28,12/31/23,2023-12-31,37,37,37,0,0,Sector 61: Educational Services
+2023,Ascent Classical Academies of Corporate Office,0,12/28/23,2023-12-28,12/31/23,2023-12-31,7,7,7,0,0,Sector 61: Educational Services
+2024,Dish Network LLC,0,1/8/24,2024-01-08,3/8/24,2024-03-08,157,157,157,0,0,Sector 51: Information
+2024,Lost Boys Interactive LLC,0,1/11/24,2024-01-11,3/15/24,2024-03-15,125,4,4,0,0,"Sector  54: Professional, Scientifc, & Technical Srvs"
+2024,ABM Industry Group,0,1/18/24,2024-01-18,3/18/24,2024-03-18,94,94,94,0,0,Sector 23: Construction
+2024,Dish Network LLC,0,1/19/24,2024-01-19,3/19/24,2024-03-19,9,9,9,0,0,Sector 51: Information
+2024,Flatirons Health and Rehabilitation (Axiom Healthcare Services).,0,1/4/24,2024-01-04,3/4/24,2024-03-04,124,124,124,0,0,Sector 62: Health Care and Social Assistance
+2024,Amentum,0,1/30/24,2024-01-30,3/1/24,2024-03-01,45,45,45,0,0,"Sector: 56,2910: Remediation Services"
+2024,IMI Norgren LLC,0,1/30/24,2024-01-30,4/1/24,2024-04-01,60,60,60,0,0,Sector: 31-33 Manufacturing
+2024,Block Inc.,0,1/30/24,2024-01-30,3/30/24,2024-03-30,13,13,13,0,0,Sector 51: Information
+2024,BillGO Inc.,0,1/31/24,2024-01-31,3/31/24,2024-03-31,80,80,80,0,0,Sector 52: Finance and Insurance
+2024,SP+ Corporation,0,1/31/24,2024-01-31,1/31/24,2024-01-31,56,56,56,0,0,Sector 81--Other Services--81293 Parking Lots and Garages
+2024,Dish Network LLC,0,2/20/24,2024-02-20,4/20/24,2024-04-20,53,53,53,0,0,Sector 51: Information
+2024,Daifuku Services America Corporation (formerly Elite Line Services) -Thornton,0,2/22/24,2024-02-22,4/22/24,2024-04-22,75,75,75,0,0,Sector 33: Manufacturing
+2024,Daifuku Services America Corporation -Colo Springs,0,2/22/24,2024-02-22,4/22/24,2024-04-22,89,89,89,0,0,Sector 33: Manufacturing
+2024,Daifuku Services America Corporation -Aurora,0,2/22/24,2024-02-22,4/22/24,2024-04-22,32,32,32,0,0,Sector 33: Manufacturing
+2024,Carestream Health Inc.,0,2/26/24,2024-02-26,4/26/24,2024-04-26,210,210,210,0,0,Sector 33: Manufacturing
+2024,"Packers Sanitation Services, Inc.’s (PSSI)",0,2/27/24,2024-02-27,4/18/24,2024-04-18,175,175,175,0,0,Sector 56: Waste Management and Remediation Services
+2024,Dish Network LLC,0,3/12/24,2024-03-12,5/11/24,2024-05-11,5,5,5,0,0,Sector 51: Information
+2024,Carestream Health Inc. - Update,1,3/20/24,2024-03-20,5/24/24,2024-05-24,19,19,19,0,0,Sector 33: Manufacturing
+2024,CommuteAir,0,2/23/24,2024-02-23,5/23/24,2024-05-23,40,40,40,0,0,Sector 48: Transportation and Warehousing
+2024,Bionano Genomics Inc.,0,3/21/24,2024-03-21,5/24/24,2024-05-24,76,76,76,0,0,Sector 33: Manufacturing
+2024,Developmental Disabilities Resource Center,0,3/11/24,2024-03-11,6/30/24,2024-06-30,46,46,46,0,0,Sector 62: Healthcare and Social Assistance
+2024,Atrium Hospitality LP/Denver Crowne Plaza,0,3/27/24,2024-03-27,5/31/24,2024-05-31,56,56,56,0,0,Sector 72: Accommodation & Food Services
+2024,Volta/Volta Charging Industries,0,3/29/24,2024-03-29,5/31/24,2024-05-31,154,1,1,0,0,Sector 33: Manufacturing
+2024,HealthHelp (a WNS Company),0,4/3/24,2024-04-03,6/2/24,2024-06-02,75,1,1,0,0,Sector  55: Management of Companies & Enterprises
+2024,Checkr,0,4/9/24,2024-04-09,6/10/24,2024-06-10,92,92,92,0,0,"Sector: 56,  561611 Investigation Personal Background Check Services."
+2024,Wheels Up Partners LLC,0,4/17/24,2024-04-17,6/16/24,2024-06-16,65,65,65,0,0,Sector 48: Transportation and Warehousing
+2024,Carestream Health,0,4/25/24,2024-04-25,6/28/24,2024-06-28,25,25,25,0,0,Sector 33: Manufacturing
+2024,University of Denver,0,4/30/24,2024-04-30,6/30/24,2024-06-30,118,118,118,0,0,Sector 61: Educational Services
+2024,Radial,0,5/1/24,2024-05-01,6/28/24,2024-06-28,84,84,84,0,0,"Sector 54: Professional, Scientific & Technical Services"
+2024,Rocky Mountain Crisis Partners,0,5/1/24,2024-05-01,6/30/24,2024-06-30,330,330,330,0,0,Sector 62: Healthccare & Social Assistance
+2024,Newrez LLC,0,5/2/24,2024-05-02,7/1/24,2024-07-01,103,103,103,0,0,Sector 52: Finance and Insurance
+2024,Walmart Store #6178,0,5/13/24,2024-05-13,6/7/24,2024-06-07,141,141,141,0,0,Sector 45: Retail Trade
+2024,Pfizer Research,0,5/15/24,2024-05-15,7/15/24,2024-07-15,,,,0,0,"Sector 32, 3254 - Pharmaceutical and Medicine Manufacturing."
+2024,Amentum,0,5/21/24,2024-05-21,7/1/24,2024-07-01,11,11,11,0,0,"Sector: 56,2910: Remediation Services"
+2024,Carestream (Update),1,5/21/24,2024-05-21,7/22/24,2024-07-22,18,18,18,0,0,Sector 33: Manufacturing
+2024,Mindspring,0,5/31/24,2024-05-31,5/31/24,2024-05-31,71,71,65,6,0,Sector 62: Healthcare & Social Assistance
+2024,Mindspring (Update),1,6/4/24,2024-06-04,6/4/24,2024-06-04,49,49,49,0,0,Sector 62: Healthcare & Social Assistance
+2024,NewRez LLC,0,6/3/24,2024-06-03,8/2/24,2024-08-02,317,317,317,0,0,Sector 52: Finance and Insurance
+2024,TSG Ski & Golf,0,6/14/24,2024-06-14,6/14/24,2024-06-14,63,63,3,47,13,"Sector 71: Arts, Entertainment & Recreation, (713920 Ski Facility)"
+2024,Saint Paul Health Center,0,6/18/24,2024-06-18,9/1/24,2024-09-01,131,131,131,0,0,Sector 62: Healthcare and Social Assistance
+2024,Wells Fargo,0,6/18/24,2024-06-18,8/1/24,2024-08-01,80,80,80,0,0,Sector 52: Finance and Insurance
+2024,Newrez LLC,0,6/27/24,2024-06-27,8/26/24,2024-08-26,187,187,187,0,0,Sector 52: Finance and Insurance
+2024,Sodexo - St. Francis Interquest,0,7/8/24,2024-07-08,8/4/24,2024-08-04,7,7,7,0,0,Sector 56:  Administrative and Support and Waste Management and Remediation Services
+2024,Sodexo - St. Francis Medical Center,0,7/8/24,2024-07-08,8/4/24,2024-08-04,48,48,48,0,0,Sector 56:  Administrative and Support and Waste Management and Remediation Services
+2024,Sodexo - Penrose Hospital,0,7/8/24,2024-07-08,8/4/24,2024-08-04,52,52,52,0,0,Sector 56:  Administrative and Support and Waste Management and Remediation Services
+2024,LogRhythm,0,7/16/24,2024-07-16,9/9/24,2024-09-09,80,80,80,0,0,"Sector 54: Professional, Scientific & Technical Services"
+2024,Carestream Health,0,7/17/24,2024-07-17,9/16/24,2024-09-16,21,21,21,0,0,Sector 33: Manufacturing
+2024,Amentum,0,7/29/24,2024-07-29,9/30/24,2024-09-30,72,72,72,0,0,"Sector 56,2910: Remediation Services"
+2024,Radial,0,7/30/24,2024-07-30,9/30/24,2024-09-30,79,79,79,0,0,"Sector 54: Professional, Scientific & Technical Services"
+2024,TPS Parking Mgmt,0,8/1/24,2024-08-01,9/30/24,2024-09-30,85,79,85,0,0,"Sector 81, 2930: Parking Lots and Garages"
+2024,True Value,0,8/8/24,2024-08-08,9/6/24,2024-09-06,49,49,49,0,0,"Sector 44,4130: Hardware Stores"
+2024,Casey's Pond,0,8/19/24,2024-08-19,10/18/24,2024-10-18,63,63,63,0,0,Sector 62: Healthcare and Social Assistance
+2024,Wells Fargo,0,8/20/24,2024-08-20,11/20/24,2024-11-20,70,70,70,0,0,"Sector 52,2110 Commercial Banking"
+2024,ImmunityBio Inc.,0,8/30/24,2024-08-30,10/29/24,2024-10-29,5,5,25,0,0,"Sector 54,541: Professional, Scientific, and Technical Services​​ Industries"
+2024,Lost Boys Interactive LLC,0,9/6/24,2024-09-06,9/9/24,2024-09-09,3,3,3,0,0,"Sector 54,541: Professional, Scientific, and Technical Services​​ Industries"
+2024,Sodexo Service West (SDH),0,9/13/24,2024-09-13,11/9/24,2024-11-09,55,55,55,0,0,"Sector 72,2319: Food Service Contractors"
+2024,"AGC Biologics, Inc.",0,9/18/24,2024-09-18,11/22/24,2024-11-22,85,85,85,0,0,Sector 541714: Research and Development in Biotechnology
+2024,Sinton Dairy Foods Company,0,9/26/24,2024-09-26,12/30/26,2026-12-30,64,64,64,0,0,Sector 31-33: Manufacturing
+2024,Kaleo Inc.,0,9/30/24,2024-09-30,11/30/24,2024-11-30,58,1,1,0,0,Sector 54-1720: Research & Development in Social Sciences/Humanities
+2024,Thiess,0,10/29/24,2024-10-29,11/28/24,2024-11-28,112,112,112,0,0,"Sector 21,2230 - Copper, Nickel, Lead, and Zinc Mining"
+2024,Chord Energy,0,11/4/24,2024-11-04,11/4/24,2024-11-04,313,313,313,0,0,"Sector: 56,2910: Remediation Services"
+2024,UPS,0,11/14/24,2024-11-14,1/15/25,2025-01-15,404,404,404,0,0,Sector:  492110: Couriers & Express Delivery Services
+2024,Boeing,0,11/15/24,2024-11-15,1/17/25,2025-01-17,62,63,62,0,0,"Sector 33,6411: Aircraft Manufacturing"
+2024,Brown Brothers Resources Holding,0,12/2/24,2024-12-02,12/6/24,2024-12-06,121,121,121,0,0,Sector 23: Construction
+2024,Russ Davis Wholesale,0,12/2/24,2024-12-02,1/31/25,2025-01-31,109,109,109,0,0,"Sector 42,4480: Fresh Fruit  Vegetable Merchant"
+2024,Natural Fiber Welding,0,12/10/24,2024-12-10,2/8/25,2025-02-08,91,1,1,0,0,"Sector 31,314: Broadwoven Fabric Mills"
+2024,GetInsured,0,12/20/24,2024-12-20,2/19/25,2025-02-19,430,1,1,0,0,Sector 52: Finance and Insurance
+2025,Nordstrom Credit Bank,0,12/30/25,2025-12-30,3/1/26,2026-03-01,48,48,48,0,0,522210 - Credit Card Issuing
+2025,Amentum (Update),1,12/4/25,2025-12-04,1/26/26,2026-01-26,,,,,,"54,1330: Engineering Services"
+2025,Heibar Installation Inc.,0,12/2/25,2025-12-02,1/30/26,2026-01-30,74,74,74,0,0,"238220 - Plumbing, Heating & Air Conditioning Contractors"
+2025,Nordstrom Credit Bank,0,11/20/25,2025-11-20,2/1/26,2026-02-01,14,14,14,0,0,522210 - Credit Card Issuing
+2025,ColoWyo Coal Company LP (UPDATE),1,11/18/25,2025-11-18,1/5/26,2026-01-05,,133,133,0,0,"21: Mining, quarrying & Oil & Gas Extraction"
+2025,Nordstrom Credit Bank,0,11/17/25,2025-11-17,2/21/26,2026-02-21,59,59,59,0,0,522210 - Credit Card Issuing
+2025,Smokin Bear LLC,0,11/14/25,2025-11-14,1/13/26,2026-01-13,125,125,125,0,0,"72,2513 Limited Service Restaurant"
+2025,ColoWyo Coal Company LP,0,11/4/25,2025-11-04,1/6/26,2026-01-06,133,133,133,0,0,"21: Mining, quarrying & Oil & Gas Extraction"
+2025,American Medical Response,0,10/31/25,2025-10-31,12/31/25,2025-12-31,87,87,87,0,0,"62,1910: Ambulance Services"
+2025,Battelle,0,10/30/25,2025-10-30,12/29/25,2025-12-29,9,9,9,0,0,"54,1330: Engineering Services"
+2025,Salvation Army (updated),1,10/29/25,2025-10-29,12/31/25,2025-12-31,135,135,135,0,0,81: Other Services (Except Public Administration)
+2025,Comcast,0,10/15/25,2025-10-15,12/31/25,2025-12-31,302,302,302,0,0,"51,6210: Media Streaming Distribution Services"
+2025,Newmont (Update/Phase 3),1,10/15/25,2025-10-15,12/14/25,2025-12-14,65,65,65,0,0,"21,2299: All Other Metal Ore Mining"
+2025,TIAA,0,10/2/25,2025-10-02,12/1/25,2025-12-01,31,31,31,0,0,"52,2180: Savings Institutions & Other Depositories"
+2025,Amentum,0,10/1/25,2025-10-01,12/1/25,2025-12-01,10,10,10,0,0,"54,1330: Engineering Services"
+2025,Newmont,0,10/1/25,2025-10-01,11/30/25,2025-11-30,23,23,23,0,0,"21,212: Gold Ore & Sliver Ore Mining"
+2025,ACG Biologics,0,9/16/25,2025-09-16,11/15/25,2025-11-15,278,267,267,0,0,"32,5414: Biological Products (Except Manufacturing)"
+2025,Safeway Inc. Store 1792,0,9/9/25,2025-09-09,11/7/25,2025-11-07,85,85,85,0,0,"44,5110: Supermarkets and Other Grocery"
+2025,Safeway Inc. Store 0017,0,9/9/25,2025-09-09,11/7/25,2025-11-07,62,62,62,0,0,"44,5110: Supermarkets and Other Grocery"
+2025,Safeway Inc. Store 0137,0,9/9/25,2025-09-09,11/7/25,2025-11-07,61,61,61,0,0,"44,5110: Supermarkets and Other Grocery"
+2025,Safeway Inc. Store 0835,0,9/9/25,2025-09-09,11/7/25,2025-11-07,63,63,63,0,0,"44,5110: Supermarkets and Other Grocery"
+2025,Safeway Inc. Store 0862,0,9/9/25,2025-09-09,11/7/25,2025-11-07,54,54,54,0,0,"44,5110: Supermarkets and Other Grocery"
+2025,Safeway Inc. Store 0881,0,9/9/25,2025-09-09,11/7/25,2025-11-07,64,64,64,0,0,"44,5110: Supermarkets and Other Grocery"
+2025,Safeway Inc. Store 1038,0,9/9/25,2025-09-09,11/7/25,2025-11-07,65,65,65,0,0,"44,5110: Supermarkets and Other Grocery"
+2025,Safeway Inc. Store 1721,0,9/9/25,2025-09-09,11/7/25,2025-11-07,53,53,53,0,0,"44,5110: Supermarkets and Other Grocery"
+2025,Safeway Inc. Store 2915,0,9/9/25,2025-09-09,11/7/25,2025-11-07,50,50,50,0,0,"44,5110: Supermarkets and Other Grocery"
+2025,Safeway Inc. Store 3723,0,9/9/25,2025-09-09,11/7/25,2025-11-07,60,60,60,0,0,"44,5110: Supermarkets and Other Grocery"
+2025,Banner Health,0,9/4/25,2025-09-04,11/5/25,2025-11-05,351,351,351,0,0,"62,22110: General Medical & Surgical Hospitals"
+2025,TeKnowledge OPS USA,0,8/29/25,2025-08-29,10/30/25,2025-10-30,324,324,324,0,0,"54,1519: Other Computer Related Services"
+2025,Newmont,0,8/28/25,2025-08-28,10/28/25,2025-10-28,19,19,19,0,0,"21,2299: All Other Metal Ore Mining"
+2025,Amentum,0,8/25/25,2025-08-25,10/31/25,2025-10-31,60,60,60,0,0,"54,1330: Engineering Services"
+2025,Battelle,0,8/25/25,2025-08-25,10/24/25,2025-10-24,3,3,3,0,0,"54,1330: Engineering Services"
+2025,Nordstrom Credit Bank,0,8/22/25,2025-08-22,11/15/25,2025-11-15,28,28,28,0,0,522210 - Credit Card Issuing.
+2025,Block Inc.,0,8/12/25,2025-08-12,10/13/25,2025-10-13,2,2,2,0,0,"13,7331: Concrete Block & Brick Manufacturing"
+2025,Battelle,0,8/11/25,2025-08-11,4Q 2026,,14,14,14,0,0,"54,1330: Engineering Services"
+2025,TIAA (Update),1,8/1/25,2025-08-01,10/1/25,2025-10-01,66,66,66,0,0,"52,2180: Savings Institutions & Other Depositor Credit Intermediator"
+2025,Amentum,0,7/30/25,2025-07-30,10/31/25,2025-10-31,55,55,55,0,0,"54,1330: Engineering Services"
+2025,Nordstrom,0,7/29/25,2025-07-29,10/18/25,2025-10-18,43,43,43,0,0,522210 - Credit Card Issuing.
+2025,Battelle,0,7/14/25,2025-07-14,9/12/25,2025-09-12,7,,,0,0,"54,1330: Engineering Services"
+2025,OneTouch,0,7/10/25,2025-07-10,7/10/25,2025-07-10,70,70,70,0,0,"54,1613 Markeing Consulting Services"
+2025,QualityBuilt,0,7/7/25,2025-07-07,7/3/25,2025-07-03,2,2,2,0,0,23.6220 Commercial and Institutional Building Construction
+2025,Bowhead Mission Solutions LLC (Newport Rd),0,6/27/25,2025-06-27,8/28/25,2025-08-28,76,76,76,0,0,92: Public Administration
+2025,Bowhead Missions Solutions LLC (Aviation Way),0,6/27/25,2025-06-27,8/28/25,2025-08-28,10,10,10,0,0,92: Public Administration
+2025,Nordstrom,0,6/26/25,2025-06-26,8/16/25,2025-08-16,30,30,30,0,0,522210 - Credit Card Issuing.
+2025,Amentum,0,6/24/25,2025-06-24,9/30/25,2025-09-30,135,135,135,0,0,"54,1330: Engineering Services"
+2025,Sodexo,0,6/11/25,2025-06-11,6/30/25,2025-06-30,152,152,152,0,0,561210 - Facilities Support Services
+2025,Amentum,0,6/5/25,2025-06-05,8/25,,92,92,92,0,0,"54,1330: Engineering Services"
+2025,Chevron,0,5/2/25,2025-05-02,7/1/25,2025-07-01,125,125,125,0,0,"32,4110: Petroleum Refineries"
+2025,TIAA,0,4/29/25,2025-04-29,,,84,84,84,0,0,"52,2180: Savings Institutions & Other Depositor Credit Intermediator"
+2025,Hallcon,0,4/24/25,2025-04-24,4/25/25,2025-04-25,104,104,104,0,0,48:49: Transportation
+2025,Battelle,0,4/21/25,2025-04-21,6/20/25,2025-06-20,234,234,234,0,0,"56,2910: Remediation Services"
+2025,Thule Inc.,0,4/16/25,2025-04-16,10/3/25,2025-10-03,40,22,22,0,0,Sector 31-33: Manufacturing
+2025,Vail Corporation,0,4/2/25,2025-04-02,6/2/25,2025-06-02,64,64,64,0,0,"71,3920: Skiing Facilities (HR Shared Services Unit)"
+2025,JVS Masonry,0,4/1/25,2025-04-01,5/31/25,2025-05-31,44,44,44,0,0,23: Construction
+2025,Robert Russell Eastern Star Masonic Retirement Camps,0,4/1/25,2025-04-01,4/15/25,2025-04-15,89,89,89,0,0,62: Healthcare
+2025,Block Inc.,0,3/25/25,2025-03-25,3/25/25,2025-03-25,21,21,21,0,0,"13,7331: Concrete Block & Brick Manufacturing"
+2025,Amentum,0,3/24/25,2025-03-24,5/1/25,2025-05-01,93,93,93,0,0,"Sector 56,2910: Remediation Services"
+2025,Meati,0,3/7/25,2025-03-07,3/6/25,2025-03-06,150,150,150,0,0,"42,4470: Meat & Meat Product Merchant Wholesales"
+2025,Microchip,0,3/4/25,2025-03-04,5/3/25,2025-05-03,238,238,238,0,0,"33,4413: Semi-Conductor & Related Manufacturing"
+2025,West Springs Hospital,0,2/24/25,2025-02-24,3/10/25,2025-03-10,187,187,187,0,0,"62,2110 Healthcare & Social Services"
+2025,"Sherwood Food Distributors, Harvest Meat Company, Western Boxed Meat Company",0,2/18/25,2025-02-18,2/18/25,2025-02-18,45,45,45,0,0,"42,4470: Meat & Meat Product Merchant Wholesalers"
+2025,Johnstown Heights Behavioral Health,0,1/30/25,2025-01-30,3/31/25,2025-03-31,158,158,158,0,0,"62, 1330: Offices of Mental Health Practioners"
+2025,Amentum,0,1/28/25,2025-01-28,1/28/25,2025-01-28,40,40,40,0,0,"54,1330: Engineering Services"
+2025,QuantumScape Battery,0,1/28/25,2025-01-28,1/28/25,2025-01-28,54,1,1,0,0,"33,591: Battery Manufacturing"
+2025,Total Frac Solutions,0,1/28/25,2025-01-28,3/31/25,2025-03-31,11,11,11,0,0,"21,3112: Support activities for oil & gas operations"
+2025,Battelle,0,1/16/25,2025-01-16,3/17/25,2025-03-17,232,232,232,0,0,"56,2910: Remediation Services"
+2025,West Pines Behavioral Health,0,1/8/25,2025-01-08,3/31/25,2025-03-31,132,132,132,0,0,"62, 1330: Offices of Mental Health Practioners (Except Physicians)"
+2026,TIAA,0,1/2/26,2026-01-02,3/3/26,2026-03-03,101,101,101,0,0,52: Finance and Insurance
+2026,Tessera Therapeutics,0,1/6/26,2026-01-06,3/8/26,2026-03-08,90,1,1,0,0,"54,1714 R&D in Biotech (except Nano)"
+2026,Alan Ritchey,0,1/6/26,2026-01-06,2/28/26,2026-02-28,729,729,729,0,0,"48,8510 Freight Transportation"
+2026,EPTAM West LLC dba Precision Metals,0,1/15/26,2026-01-15,3/16/26,2026-03-16,134,134,134,0,0,31-33: Manufacturing
+2026,Battelle,0,1/15/2026,2026-01-15,3/16/2026,2026-03-16,1,1,1,0,0,"56,2910: Remediation Services"
+2026,KIRA Training,0,12/29/25,2025-12-29,2/28/26,2026-02-28,118,118,118,0,0,"56,1210: Facilities Support Services"
+2026,Batelle,0,2/26/26,2026-02-26,4/27/26,2026-04-27,11,11,11,0,0,"56,2910: Remediation Services"
+2026,Block,0,2/26/26,2026-02-26,4/28/26,2026-04-28,61,61,61,0,0,"NAICS codes: 513210 Software Publishing (primary), 541511 Custom Computer Programming, and 522320 Financial Services Processing (Square)."
+2026,PharmaCann Inc.,0,3/20/26,2026-03-20,5/20/26,2026-05-20,132,132,132,0,0,"11: Agriculture, forestry, fishing & hunting"
+2026,"T&H/KIRA: KIRA Infrastructure, KIRA Integrated Solutions, T&H Solutions, T&H Services, KIRA Aviation",0,4/1/26,2026-04-01,5/31/26,2026-05-31,286,286,286,0,0,"56, 54, 33, 23 (Kira Infrastructure: 562111), 236220 (KIRA Integrated Solutions), 541512 (T&H Solutions), 336143 (Kira Aviation),"
+2026,Eagle Rock Distribution,0,4/3/26,2026-04-03,6/5/26,2026-06-05,514,514,514,0,0,"42,4810 Beer & Ale Merchant Wholesalers"
+2026,Battelle,0,4/9/26,2026-04-09,6/8/26,2026-06-08,21,21,21,0,0,"56,2910: Remediation Services"
+2026,T-Mobile,0,4/10/26,2026-04-10,6/8/26,2026-06-08,51,51,51,0,0,"51,7112: Wireless Telecommunications Carriers, Except Satellite"
+2026,Tendit Group LLC,0,4/13/26,2026-04-13,4/15/26,2026-04-15,143,107,107,0,0,"56,1210 Facilities Support Services & 56,1790 Other Services to Buildings and Dwellings"
+2026,PNC Bank NA,0,4/17/26,2026-04-17,6/30/26,2026-06-30,777,777,777,0,0,522110 (Commercial Banking)
+2026,Republic National Distributing Company LLC (RNDC),0,4/22/26,2026-04-22,6/21/26,2026-06-21,320,320,,0,0,424820 - Wine and Distilled Alcoholic Beverage Merchant Wholesalers
+2026,Battelle,0,4/23/26,2026-04-23,6/22/26,2026-06-22,5,5,5,0,0,"56,2910: Remediation Services"
+2026,Aurora Mental Health & Recovery,0,4-30-26,2026-04-30,6/30/26,2026-06-30,91,91,91,0,0,621420 - Outpatient Mental Health and Substance Abuse Centers
+2026,TIAA - Update,1,4/29/26,2026-04-29,7/1/26,2026-07-01,110,110,110,0,0,52: Finance and Insurance
+2026,Battelle,0,4/30/26,2026-04-30,6/29/26,2026-06-29,10,10,10,0,0,"56,2910: Remediation Services"
+2026,Accel,0,4/30/26,2026-04-30,6/30/26,2026-06-30,246,246,195,51,0,"61,1110: Elementary & Secondary Schools"
+2026,CAE,0,6/1/26,2026-06-01,08/03/26,2026-08-03,58,58,58,58,0,"61,1512: Flight Training"
+2026,Paragon Space Development Corp,0,6/11/26,2026-06-11,6/11/26,2026-06-11,15,15,15,0,0,"3336 - Engine, Turbine, and Power Transmission Equipment Manufacturing"
+2026,Battelle,0,,,8/10/26,2026-08-10,1,1,1,0,0,"56,2910: Remediation Services"
+2026,Conduent,0,6/26/26,2026-06-26,7/31/26,2026-07-31,5,5,5,0,0,"56,1422: Telemarketing Bureaus & Other Contact Centers"
+2026,Battelle,0,7/9/26,2026-07-09,9/8/26,2026-09-08,18,18,18,0,0,"56,2910: Remediation Services"
+2026,The Cannabist Company,0,7/14/26,2026-07-14,09/11/26,2026-09-11,50,50,50,0,0,31-33: Manufacturing
+2026,EPTAM West LLC dba EPTAM Metals,0,7/20/26,2026-07-20,3/16/26,2026-03-16,52,52,52,0,0,31-33: Manufacturing
+2026,Travelport LP,0,7/21/26,2026-07-21,7/22/26,2026-07-22,48,57,57,0,0,"54,1512: Computer Systems Design Services, 511210: Software Publishing, 5615 - Travel & Reservation Services"
+2026,Public Storage,0,7/22/26,2026-07-22,7/22/26,2026-07-22,107,107,107,0,0,"53,1130: Lessors of Miniwarehouses & Self Storage Units for Std Self Service customer rentals"
+2026,PetVet Operating,0,7/10/26,2026-07-10,9/8/26,2026-09-08,8,8,8,0,0,"54,1940: Veterinary Services"
+2026,Public Storage Correction to 7/22/26 WARN,1,7/24/26,2026-07-24,7/22/26,2026-07-22,68,68,68,0,0,"53,1130: Lessors of Miniwarehouses & Self Storage Units for Std Self Service customer rentals"
+2026,Tlingt Haida,0,7/29/26,2026-07-29,9/28/26,2026-09-28,295,295,295,0,0,"56,1210: Facilities Support Services"
+2026,TIAA,0,7/31/26,2026-07-31,10/1/26,2026-10-01,20,20,20,0,0,52: Finance and Insurance
+2026,80 Acres Urban Agriculture dba 80 Acres Farms,0,8/3/26,2026-08-03,8/3/26,2026-08-03,60,60,60,0,0,"11,1419: Other Food Crops Grown Under Cover"
+2026,NR ParentCO dba Native Roots,0,8/3/26,2026-08-03,10/2/26,2026-10-02,141,141,141,0,0,"45,9991: Marijuana Stores, Medical or Recreational"
+2026,Battelle,0,8-6-26,2026-08-06,10/5/26,2026-10-05,12,12,12,0,0,"56,2910: Remediation Services"
+2026,Battelle,0,8/13/26,2026-08-13,10/12/26,2026-10-12,1,1,1,0,0,"56,2910: Remediation Services"
+2026,Mission Foods,0,8/14/26,2026-08-14,10/13/26,2026-10-13,90,90,90,0,0,"31,1830: Bakery & Tortilla Manufacturing"
+2026,Montrose Forest Products,0,8/8/26,2026-08-08,9/8/26,2026-09-08,90,90,90,0,0,31-33: Manufacturing
+2026,SP Plus - A Metropolis Company,0,9/8/26,2026-09-08,10/1/26,2026-10-01,73,73,73,0,0,"81,2930: Parking Lots & Garages"
+2026,Battelle,0,9/10/26,2026-09-10,11/9/26,2026-11-09,15,15,15,9,9,"56,2910: Remediation Services"
+2026,Navajo Manufacturing Co. Inc.,0,9/9/26,2026-09-09,,,102,102,102,0,0,"424: Merchant Wholesalers, Non Durable Goods"
+2026,"T&H/KIRA: KIRA Infrastructure, KIRA Integrated Solutions, T&H Solutions, T&H Services, KIRA Aviation Update",1,9/25/26,2026-09-25,,,264,264,264,0,0,"56, 54, 33, 23 (Kira Infrastructure: 562111), 236220 (KIRA Integrated Solutions), 541512 (T&H Solutions), 336143 (Kira Aviation),"
+2026,Intermountain Health/Trinsic,0,10/2/26,2026-10-02,12/9/26,2026-12-09,117,117,117,0,0,62: Healthcare & Social Assistance
+2026,Cemex,0,9/22/26,2026-09-22,11/2/26,2026-11-02,70,70,70,0,0,"32,7310: Cement Manufacturing"
+2026,Battelle,0,10/8/26,2026-10-08,12/7/26,2026-12-07,4,4,4,0,0,"56,2910: Remediation Services"
+2026,Endeavors,0,10/29/26,2026-10-29,12/31/26,2026-12-31,5,5,5,0,0,"62,4190: Other Individual & Family Services"
